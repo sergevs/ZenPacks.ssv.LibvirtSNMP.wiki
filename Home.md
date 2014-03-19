@@ -3,4 +3,4 @@ The zenpack provides monitoring for libvirt compatible virtualisation systems, s
 It uses Libvirt-snmp as data provider, see http://wiki.libvirt.org/page/Libvirt-snmp.
 
 Overview of the component:
-![Screenshot 1](images/libvirt-snmp1.png)
+![Screenshot 1](https://raw.github.com/wiki/sergevs/ZenPacks.ssv.LibvirtSNMP/images/libvirt-snmp1.png)
